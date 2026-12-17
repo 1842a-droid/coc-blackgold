@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101416">
+<title>调查员档案 · COC 黑金人物卡</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script>
+<script defer src="rules.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap row">
+ <img class="mark" src="mark.svg" alt=""><h1>调查员档案</h1><span class="edition">COC 7th</span>
+ <div class="sp"></div><span id="saved" role="status">已存本机</span>
+ <button data-do="files" class="border" data-icon="folder">角色管理</button>
+</div></header>
+<div class="wrap">
+ <section class="hero">
+  <button class="portrait" data-do="photo" aria-label="更换头像"><img id="face" src="portrait.svg" alt=""><i data-icon="camera"></i></button>
+  <div class="bio">
+   <small id="serial"></small>
+   <button class="name" data-do="profile"><span id="name"></span><i data-icon="pen"></i></button>
+   <div class="summary"><button data-do="job"><i data-icon="bag"></i><span id="job"></span><i data-icon="down"></i></button><button data-do="profile" id="age"></button><button data-do="profile" id="gender"></button></div>
+  </div>
+ </section>
+ <nav aria-label="人物卡栏目">
+  <button data-tab="0" data-icon="stat">属性</button>
+  <button data-tab="1" data-icon="book">技能</button>
+  <button data-tab="2" data-icon="sword">装备</button>
+  <button data-tab="3" data-icon="feather">背景</button>
+ </nav>
+ <main></main>
+ <div class="credit">黑金人物卡　/　原卡 秋叶 EXODUS　·　贝尔 sama 喵</div>
+</div>
+<footer><div class="wrap row">
+ <div class="export"><i data-icon="terminal"></i><b>骰娘指令</b><small id="count"></small></div>
+ <div class="switch"><button data-mode="0">完整版</button><button data-mode="1">简化版</button></div>
+ <div class="sp"></div>
+ <button class="preview" data-do="view" data-icon="eye">预览</button>
+ <button class="primary" data-do="copy" data-icon="copy">复制 .st 指令</button>
+</div></footer>
+<dialog><div class="dialogtop row"><h2></h2><button data-do="close" aria-label="关闭" data-icon="close"></button></div><div id="body"></div></dialog>
+<input type="file" id="restore" accept=".json,application/json" hidden>
+<input type="file" id="upload" accept="image/*" hidden>
+<div id="toast" role="status"></div>
+<noscript>请开启 JavaScript 以使用人物卡。</noscript>
+</body></html>
